@@ -21,6 +21,22 @@
   </a>
 </p>
 
+<!-- Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=waizhussain9955&style=for-the-badge&color=00F0FF&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://github.com/waizhussain9955?tab=followers">
+    <img src="https://img.shields.io/github/followers/waizhussain9955?style=for-the-badge&logo=github&label=Followers&color=181717" alt="Followers" />
+  </a>
+  <img src="https://img.shields.io/github/stars/waizhussain9955?style=for-the-badge&logo=github&label=Total%20Stars&color=yellow" alt="Total stars" />
+</p>
+
+<!-- Trophies -->
+<div align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-trophies.vercel.app/?username=waizhussain9955&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15" alt="Waiz Hussain Trophies" />
+  </a>
+</div>
+
 ---
 
 ## 👨‍💻 About Me
@@ -108,12 +124,11 @@ I am a **Full Stack Developer & AI Builder** specializing in modern, scalable, a
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=waizhussain9955&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true&include_all_commits=true" width="48%" alt="GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=waizhussain9955&theme=tokyonight&hide_border=true&background=0D1117" width="48%" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=waizhussain9955&theme=tokyonight&hide_border=true&background=0D1117" width="48%" alt="GitHub streak" />
 </div>
 <br>
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waizhussain9955&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" alt="Top languages" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=waizhussain9955&bg_color=0D1117&color=00F0FF&line=00F0FF&point=FFFFFF&area=true&hide_border=true" width="48%" alt="Activity graph" />
 </div>
 
 ---
